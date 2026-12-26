@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+
+# Local originals
+/crimsonVampire.gif
+/Reel_9x16.mp4
